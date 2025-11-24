@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jembar Waterpark - Majalengka</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="container nav-wrapper">
+            <h1 class="logo">Jembar Waterpark</h1>
+            
+            <nav class="nav" id="nav-menu">
+                <a href="#home">Beranda</a>
+                <a href="#about">About</a>
+                <a href="#wahana">Wahana</a>
+                <a href="#galeri">Galeri</a>
+                <a href="#paket">Paket Wisata</a>
+                <a href="#kontak">Pemesanan</a>
+            </nav>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero container">
+        <div class="hero-text">
+            <h2>Selamat Datang di Jembar Waterpark</h2>
+            <p class="alamat">Jalan Blok Kamis, Ranji Wetan, Kasokandel, Majalengka, Jawa Barat 45453</p>
+
+            <p class="tiket">
+                Harga tiket masuk:  
+                <strong>Rp30.000</strong> (Hari Biasa) • 
+                <strong>Rp40.000</strong> (Akhir Pekan)
+            </p>
+
+            <a href="#kontak" class="btn">Pesan Tiket Sekarang</a>
+        </div>
+
+        <div class="hero-gallery">
+            <img src="images/slide1.jpg.jpg">
+            <img src="images/slide2.jpg.jpg">
+            <img src="images/slide3.jpg.jpg">
+            <img src="images/slide4.jpg.jpg">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about">
+        <h3>Tentang Jembar Waterpark</h3>
+        <p>Jembar Waterpark adalah taman rekreasi air terbesar di Majalengka dengan tema dinosaurus dan area bermain keluarga yang seru.</p>
+    </section>
+
+    <!-- WAHANA -->
+    <section id="wahana" class="container wahana">
+        <h3>Fasilitas</h3>
+
+        <div class="feature-grid">
+            <div class="feature-card">waterboom</div>
+            <div class="feature-card">Kolam Anak</div>
+            <div class="feature-card">Kantin</div>
+            <div class="feature-card">Terapi Ikan</div>
+
+            <div class="feature-card">Area Parkir Luas</div>
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section id="galeri" class="container galeri">
+        <h3>Wahana</h3>
+
+        <div class="masonry">
+            <div class="brick"><img src="images/gal1.jpg.jpg"><p>Kolam Arus</p></div>
+            <div class="brick"><img src="images/gal2.jpg.jpg"><p>Area Bermain</p></div>
+            <div class="brick"><img src="images/gal3.jpg.jpg"><p>ATV</p></div>
+            <div class="brick"><img src="images/gal4.jpg.jpg"><p>Kolam Anak</p></div>
+            <div class="brick"><img src="images/gal5.jpg.jpg"><p>Dinosaurus</p></div>
+        </div>
+    </section>
+
+    <!-- PAKET -->
+    <section id="paket" class="container paket">
+        <h3>Paket Wisata</h3>
+
+        <div class="paket-grid">
+            <div class="paket-card">
+                <img src="images/paket1.jpg.jpg">
+                <h4>Paket Keluarga</h4>
+                <p>Tiket masuk + loker + snack.</p>
+                <span>Rp150.000 / keluarga</span>
+            </div>
+
+            <div class="paket-card">
+                <img src="images/paket2.jpg.jpg">
+                <h4>Paket Study Tour</h4>
+                <p>Paket rombongan sekolah.</p>
+                <span>Hubungi untuk harga</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM PEMESANAN -->
+    <section id="kontak" class="container kontak">
+        <h3>Pemesanan Tiket</h3>
+
+        <form id="booking-form">
+            <label>Nama</label>
+            <input type="text" name="nama" required>
+
+            <label>Tanggal Kunjungan</label>
+            <input type="date" name="tanggal" required>
+
+            <label>Jumlah Tiket</label>
+            <input type="number" name="jumlah" min="1" value="1" required>
+
+            <button class="btn" type="submit">Kirim Pemesanan</button>
+        </form>
+
+        <div id="booking-result"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Jembar Waterpark - Majalengka</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
